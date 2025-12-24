@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Sathisha.net</title>
+<script type="text/javascript" src="tools/jquery.min.js"></script>
+
+<link href="css/404_style.css" rel="stylesheet" type="text/css" media="screen" />
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.min.css">
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+<meta name="viewport" content="width=device-width, initial-scale = 1.0, user-scalable = yes">
+<!-- Google Analytics -->
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+ga('create', 'UA-73121974-1', 'auto',{anonymizeIp: true});
+ga('send', 'pageview',{anonymizeIp: true});
+</script>
+<!-- End Google Analytics -->
+        <meta charset="utf=8">
+        <style type="text/css">
+            #posts {
+                width: 100%;
+                height: 350px;
+                margin: auto
+            }
+
+        </style>
+    </head>
+    <body onload="return ran_col()" onclick="return ran_col()">
+
+      <div class="wrapper">
+
+        <div id="posts">
+
+          <div class="header" >
+
+            <div class="xouter">
+              <div class="xinner">
+                <h1 id="logo"><font id='fnt'>Sathisha.net</font></h1>
+              </div>
+            </div>
+
+            <div class="content-wrap">
+              <div class="comingsoon">
+                <h2>Coming Soon</h2>
+                <p></p>
+              </div>
+
+              <div class="content">
+                <p>This site is under maintanance. <br/>Sorry for the inconvenience.</p>
+              </div>
+            </div>
+
+          </div> <!-- end header -->
+
+        </div>
+
+      </div>
+
+      <div class="social">
+  			<a href="http://www.facebook.com/sathiamour" target="_blank" class="fa-stack fa-lg" onclick="ga('send', 'event', 'Facebook', 'onclick', 'pageview', {anonymizeIp: true});">
+  				 <i class="fa fa-circle fa-stack-2x" id="icn1"></i>
+  				 <i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+  			</a>
+  			<a href="http://twitter.com/sathisssha" target="_blank" class="fa-stack fa-lg" onclick="ga('send', 'event', 'Twitter', 'pageview', {anonymizeIp: true});">
+  				 <i class="fa fa-circle fa-stack-2x" id="icn2"></i>
+  				 <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+  			</a>
+  			<a href="https://plus.google.com/u/0/+SathishKumarAndroid" target="_blank" class="fa-stack fa-lg" onclick="ga('send', 'event', 'google-plus', 'pageview', {anonymizeIp: true});">
+  				 <i class="fa fa-circle fa-stack-2x"  id="icn3"></i>
+  				 <i class="fa fa-google-plus fa-stack-1x fa-inverse"></i>
+  			</a>
+  			<a href="http://in.linkedin.com/in/sathishandroid" target="_blank" class="fa-stack fa-lg" onclick="ga('send', 'event', 'LinkedIn', 'pageview', {anonymizeIp: true});">
+  				 <i class="fa fa-circle fa-stack-2x"  id="icn4"></i>
+  				 <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+  			</a>
+  			<a href="https://www.instagram.com/sathi.sssha/" target="_blank" class="fa-stack fa-lg" onclick="ga('send', 'event', 'instagram', 'pageview', {anonymizeIp: true});">
+  				 <i class="fa fa-circle fa-stack-2x"  id="icn5"></i>
+  				 <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+  			</a>
+  			  			 			
+  		</div>
+        <script type="text/javascript">
+            function ran_col() { //function name
+                var color = '#'; // hexadecimal starting symbol
+                var letters = ['00bcd4','FF5722','e91e63','536dF3','E51c23','FFD740','CDDC39','9E9E9E']; //Set your colors here
+                color += letters[Math.floor(Math.random() * letters.length)];
+                document.getElementById('posts').style.background = color; // Setting the random color on your div element.
+                document.getElementById('fnt').style.color = color;
+                document.getElementById('icn1').style.color = color;
+                document.getElementById('icn2').style.color = color;
+                document.getElementById('icn3').style.color = color;
+                document.getElementById('icn4').style.color = color;
+                document.getElementById('icn5').style.color = color;
+            }
+        </script>
+       
+    </body>
+</html>
